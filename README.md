@@ -14,16 +14,14 @@
 
 ### The projects immediate plans :raising_hand: .
 
-<img align="right" width="200" src="https://pic.rmb.bdstatic.com/bjh/down/99b15364feac6f5cb587e8884b4361cc.gif" />
+### 🎯 Current Focus Projects
 
-1. [Tencent/cherry-markdown](https://github.com/Tencent/cherry-markdown)
-2. [Tencent/tdesign-flutter](https://github.com/Tencent/tdesign-flutter)
-3. [Tencent/tdesign-vue-next](https://github.com/Tencent/tdesign-vue-next)
-3. [Tencent/tvision](https://github.com/Tencent/tvision)
-4. [Tencent/tdesign-react](https://github.com/Tencent/tdesign-react)
-5. [Tencent/tdesign](https://github.com/Tencent/tdesign)
-6. 
-7.   ...
+1. [Tencent/cherry-markdown](https://github.com/Tencent/cherry-markdown) — A powerful Markdown editor
+2. [Tencent/tdesign-flutter](https://github.com/Tencent/tdesign-flutter) — A Flutter UI component library
+3. [Tencent/tdesign-vue-next](https://github.com/Tencent/tdesign-vue-next) — A Vue 3 UI component library
+4. [Tencent/tvision](https://github.com/Tencent/tvision) — A data visualization library
+5. [Tencent/tdesign](https://github.com/Tencent/tdesign) — An enterprise design system
+6. More to come...
 
 ---
 
